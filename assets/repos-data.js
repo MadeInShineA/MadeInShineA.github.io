@@ -8,7 +8,7 @@ window.REPOS = [
     "forks": 0,
     "isFork": false,
     "createdAt": "2025-05-22T07:24:00Z",
-    "updatedAt": "2026-11-28T21:28:09Z",
+    "updatedAt": "2026-11-28T22:45:14Z",
     "owner": {
       "login": "MadeInShineA"
     },
@@ -24,6 +24,28 @@ window.REPOS = [
       "Scala": 23747,
       "Python": 7499,
       "Shell": 276
+    }
+  },
+  {
+    "name": "entire-template",
+    "description": null,
+    "url": "https://github.com/MadeInShineA/entire-template",
+    "stargazerCount": 0,
+    "forks": 0,
+    "isFork": false,
+    "createdAt": "2026-11-28T22:34:45Z",
+    "updatedAt": "2026-11-28T22:34:55Z",
+    "owner": {
+      "login": "MadeInShineA"
+    },
+    "commits": 1,
+    "languages": [
+      "Shell",
+      "Nix"
+    ],
+    "languageSizes": {
+      "Shell": 3408,
+      "Nix": 633
     }
   },
   {
@@ -92,13 +114,13 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 2,
+    "commits": 4,
     "languages": [
       "Nix",
       "Shell"
     ],
     "languageSizes": {
-      "Nix": 1132,
+      "Nix": 1152,
       "Shell": 10
     }
   },
@@ -242,7 +264,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 6114,
+    "commits": 6115,
     "languages": [
       "HTML",
       "JavaScript",
