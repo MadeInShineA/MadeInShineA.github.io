@@ -238,7 +238,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 73,
+    "commits": 77,
     "languages": [
       "Java",
       "Vue",
@@ -250,9 +250,9 @@ window.REPOS = [
       "Shell"
     ],
     "languageSizes": {
-      "Java": 569010,
-      "Vue": 199669,
-      "TypeScript": 115092,
+      "Java": 648584,
+      "Vue": 235574,
+      "TypeScript": 125056,
       "CSS": 5359,
       "Dockerfile": 2967,
       "Nix": 1252,
@@ -310,7 +310,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 6139,
+    "commits": 6140,
     "languages": [
       "HTML",
       "JavaScript",
