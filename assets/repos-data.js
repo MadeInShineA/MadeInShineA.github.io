@@ -398,7 +398,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 6197,
+    "commits": 6198,
     "languages": [
       "HTML",
       "JavaScript",
@@ -450,7 +450,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 216,
+    "commits": 218,
     "languages": [
       "QML",
       "Luau",
@@ -463,7 +463,7 @@ window.REPOS = [
     "languageSizes": {
       "QML": 265789,
       "Luau": 78554,
-      "Nix": 67068,
+      "Nix": 68312,
       "Lua": 10826,
       "Shell": 10429,
       "CSS": 2113,
@@ -1280,7 +1280,7 @@ window.REPOS = [
     ],
     "languageSizes": {
       "Jupyter Notebook": 51687,
-      "Rust": 21746,
+      "Rust": 22213,
       "Python": 9184
     }
   },
