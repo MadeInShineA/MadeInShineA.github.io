@@ -2,17 +2,17 @@
 window.REPOS = [
   {
     "name": "freenet-personal-guestbook",
-    "description": null,
+    "description": "This repository contains my personal guestbook, which is hosted on the Freenet network.",
     "url": "https://github.com/MadeInShineA/freenet-personal-guestbook",
     "stargazerCount": 0,
     "forks": 0,
     "isFork": false,
     "createdAt": "2026-12-29T22:44:03Z",
-    "updatedAt": "2026-12-30T15:13:40Z",
+    "updatedAt": "2026-12-30T21:48:13Z",
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 24,
+    "commits": 46,
     "languages": [
       "Rust",
       "Vue",
@@ -23,9 +23,9 @@ window.REPOS = [
       "Shell"
     ],
     "languageSizes": {
-      "Rust": 5717,
-      "Vue": 4219,
-      "Nix": 1651,
+      "Rust": 8120,
+      "Vue": 4206,
+      "Nix": 1667,
       "Lua": 1580,
       "TypeScript": 1390,
       "HTML": 302,
@@ -78,7 +78,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 10,
+    "commits": 11,
     "languages": [
       "HTML",
       "Nix",
@@ -458,7 +458,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 6205,
+    "commits": 6206,
     "languages": [
       "HTML",
       "JavaScript",
