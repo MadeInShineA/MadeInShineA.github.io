@@ -12,22 +12,22 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 46,
+    "commits": 50,
     "languages": [
       "Rust",
       "Vue",
       "Nix",
-      "Lua",
       "TypeScript",
+      "Lua",
       "HTML",
       "Shell"
     ],
     "languageSizes": {
       "Rust": 8120,
-      "Vue": 4206,
+      "Vue": 4359,
       "Nix": 1667,
+      "TypeScript": 1621,
       "Lua": 1580,
-      "TypeScript": 1390,
       "HTML": 302,
       "Shell": 10
     }
@@ -78,7 +78,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 11,
+    "commits": 12,
     "languages": [
       "HTML",
       "Nix",
@@ -86,7 +86,7 @@ window.REPOS = [
       "Shell"
     ],
     "languageSizes": {
-      "HTML": 3285,
+      "HTML": 3448,
       "Nix": 1064,
       "CSS": 367,
       "Shell": 10
@@ -458,7 +458,7 @@ window.REPOS = [
     "owner": {
       "login": "MadeInShineA"
     },
-    "commits": 6206,
+    "commits": 6207,
     "languages": [
       "HTML",
       "JavaScript",
